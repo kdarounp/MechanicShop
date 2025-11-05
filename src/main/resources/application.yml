@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/mechshop
+    username: app_user
+    password: 1Khashayar
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate.jdbc.time_zone: UTC
+      hibernate.default_schema: public
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8080
